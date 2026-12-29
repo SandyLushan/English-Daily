@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "level": "CET-6",
+    "focus": "TED Talks x Progressive Everyday Life Scenarios",
+    "daily_duration_minutes": "25-30",
+    "accent": "en_US",
+    "delivery": "GitHub Pages PWA (Mobile Subway Offline)"
+  },
+  "current_day": 1,
+  "completed_days": [
+    {
+      "day": 1,
+      "date": "2026-12-29",
+      "slug": "day-001",
+      "ted_title": "Try something new for 30 days",
+      "ted_speaker": "Matt Cutts",
+      "life_scene": "打破日常瓶颈 · 30天微习惯挑战"
+    }
+  ],
+  "vocab_bank": [
+    { "term": "stuck in a rut", "zh": "陷入一成不变的瓶颈", "day": 1 },
+    { "term": "follow in someone's footsteps", "zh": "效仿某人的做法", "day": 1 },
+    { "term": "it turns out (that)", "zh": "结果发现；原来", "day": 1 },
+    { "term": "cut out", "zh": "戒掉；停做", "day": 1 },
+    { "term": "fly by", "zh": "（时间）飞逝", "day": 1 },
+    { "term": "give it a shot", "zh": "试一试", "day": 1 },
+    { "term": "sustainable", "zh": "可持续的；能长期坚持的", "day": 1 },
+    { "term": "stick", "zh": "（习惯）固化、坚持下来", "day": 1 }
+  ],
+  "updated_at": "2026-12-29T10:55:00+08:00"
+}

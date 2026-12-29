@@ -1,0 +1,34 @@
+{
+  "updated_at": "2026-12-29T10:55:46+08:00",
+  "total_lessons": 1,
+  "lessons": [
+    {
+      "day": 1,
+      "slug": "day-001",
+      "date": "2026-12-29",
+      "stage": "Stage 1｜日常起居与习惯能量",
+      "life_scene": "打破日常瓶颈 · 30天微习惯挑战",
+      "title": "感觉生活一成不变？用 30 天小改变找回掌控感",
+      "ted": {
+        "title": "Try something new for 30 days",
+        "speaker": "Matt Cutts",
+        "duration": "3:27",
+        "url": "https://www.ted.com/talks/matt_cutts_try_something_new_for_30_days"
+      },
+      "vocab_count": 8,
+      "vocab_preview": [
+        "stuck in a rut",
+        "follow in someone's footsteps",
+        "it turns out (that)",
+        "cut out"
+      ],
+      "audio_files": [
+        "lessons/day-001/audio/dialogue_normal.m4a",
+        "lessons/day-001/audio/ted_excerpt_normal.m4a",
+        "lessons/day-001/audio/ted_excerpt_slow.m4a",
+        "lessons/day-001/audio/vocab_drill.m4a"
+      ],
+      "json_path": "lessons/day-001/lesson.json"
+    }
+  ]
+}

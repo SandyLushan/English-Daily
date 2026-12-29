@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>English Daily · TED 生活英语</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body data-page="home">
+  <div id="offline-banner" class="offline-banner hidden">当前处于离线模式 · 已缓存的课程与音频可正常使用</div>
+  <header class="topbar">
+    <div class="topbar-title">
+      <h1>English Daily</h1>
+      <span>CET-6 进阶 · TED × 美式生活场景</span>
+    </div>
+    <div class="topbar-actions">
+      <button id="theme-toggle" class="btn btn-icon" aria-label="切换深浅色">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid">
+      <div class="stat-box">
+        <div id="stat-total" class="stat-num">0</div>
+        <div class="stat-label">已更新天数</div>
+      </div>
+      <div class="stat-box">
+        <div id="stat-done" class="stat-num">0</div>
+        <div class="stat-label">已打卡完成</div>
+      </div>
+      <div class="stat-box">
+        <div id="stat-saved" class="stat-num">0</div>
+        <div class="stat-label">收藏词块</div>
+      </div>
+    </section>
+
+    <div id="latest-lesson-container"></div>
+
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="margin:0;">📚 全部每日课程</h3>
+        <span id="updated-at" class="muted" style="font-size:12px;"></span>
+      </div>
+      <div id="lesson-list"></div>
+    </section>
+
+    <section class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 style="margin:0;">⭐ 我的生词本（地铁速刷）</h3>
+        <span class="muted" style="font-size:12px;">保存在本机浏览器</span>
+      </div>
+      <div id="saved-vocab-list" class="muted">暂无收藏词块。在每日课程里点击词卡右上角「⭐」即可加入。</div>
+    </section>
+
+    <section class="card">
+      <h3>🚇 地铁离线学习小贴士</h3>
+      <p class="muted" style="margin:0;">
+        1. 点击浏览器分享按钮 → <strong>添加到主屏幕</strong>，像独立 App 一样启动。<br/>
+        2. 每天进地铁前点一下<strong>「离线缓存本课（含音频）」</strong>，地下断网也能流畅 0.85x / 1.0x 精听与翻词卡。
+      </p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

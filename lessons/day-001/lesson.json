@@ -1,0 +1,383 @@
+{
+  "day": 1,
+  "date": "2026-12-29",
+  "stage": "Stage 1｜日常起居与习惯能量",
+  "life_scene": "打破日常瓶颈 · 30天微习惯挑战",
+  "title": "感觉生活一成不变？用 30 天小改变找回掌控感",
+  "estimated_minutes": "25-30",
+  "ted": {
+    "title": "Try something new for 30 days",
+    "speaker": "Matt Cutts",
+    "duration": "3:27",
+    "url": "https://www.ted.com/talks/matt_cutts_try_something_new_for_30_days",
+    "context": "前 Google 工程师 Matt Cutts 分享自己如何摆脱日复一日的枯燥状态，用 30 天微挑战把新习惯真正坚持下来。"
+  },
+  "audio_tracks": [
+    {
+      "id": "ted_normal",
+      "label": "TED精读 常速",
+      "file": "audio/ted_excerpt_normal.m4a"
+    },
+    {
+      "id": "ted_slow",
+      "label": "TED精读 慢速",
+      "file": "audio/ted_excerpt_slow.m4a"
+    },
+    {
+      "id": "dialogue",
+      "label": "生活对话",
+      "file": "audio/dialogue_normal.m4a"
+    },
+    {
+      "id": "vocab_drill",
+      "label": "词汇跟读",
+      "file": "audio/vocab_drill.m4a"
+    }
+  ],
+  "listening": {
+    "ted_focus_note": "有网时推荐直接点上方按钮看 3分27秒完整原片。重点精听 0:00–1:40，感受美式口语里 stuck in a rut、turns out、fly by 的重音与轻快节奏。",
+    "comprehension_questions": [
+      {
+        "question": "Why did Matt Cutts start doing 30-day challenges in the first place?",
+        "options": [
+          "His doctor told him to lose weight immediately.",
+          "He felt stuck in a repetitive routine and wanted a fresh spark.",
+          "He wanted to prove he could write a bestselling novel.",
+          "His coworkers dared him to bike to the office."
+        ],
+        "answer_index": 1,
+        "explanation": "他一开始提到自己感觉“stuck in a rut（陷入一成不变的乏味日常）”，于是决定每 30 天尝试一件新事物来打破惯性。"
+      },
+      {
+        "question": "What happened to Matt's perception of time during his 30-day photo challenge?",
+        "options": [
+          "The month felt painfully slow and boring.",
+          "The days blurred together even faster than before.",
+          "Instead of flying by forgotten, each day became much more memorable.",
+          "He realized he had no free time left after work."
+        ],
+        "answer_index": 2,
+        "explanation": "他发现原本会一晃而过、毫无记忆点的一个月（months flying by, forgotten），因为每天拍一张照片而变得格外清晰难忘。"
+      },
+      {
+        "question": "According to the talk, which kind of change is most likely to stick long-term?",
+        "options": [
+          "Small, sustainable daily changes you can actually keep doing.",
+          "Dramatic overnight lifestyle overhauls.",
+          "Expensive challenges that require joining a club.",
+          "Only cutting out bad habits rather than adding new ones."
+        ],
+        "answer_index": 0,
+        "explanation": "Matt 最后总结道：真正能留下来（stick）的不是大起大落的极端挑战，而是微小、可持续的日常改变（small, sustainable changes）。"
+      }
+    ],
+    "cloze_items": [
+      {
+        "sentence": "A few years ago, I felt like I was {{stuck in a rut}}, so I decided to try something new for 30 days.",
+        "phonetics_tip": "stuck in a 连读听起来像 /stʌ-kɪ-nə/，冠词 a 极度弱读。"
+      },
+      {
+        "sentence": "It {{turns out}} 30 days is just about the right amount of time to add a new habit or subtract one from your life.",
+        "phonetics_tip": "turns out 连读为 /tɜːrn-zaʊt/；just about 里 t 常弱化/闪音，听感接近 jus' abou'。"
+      },
+      {
+        "sentence": "Instead of the months {{flying by}}, forgotten, the time was much more memorable.",
+        "phonetics_tip": "instead of 连读接近 /ɪnˈste-dəv/，flying 的尾音 -ng 常略微弱化，重音落在 by 上。"
+      },
+      {
+        "sentence": "I went from desk-dwelling computer nerd to the {{kind of guy}} who bikes to work—for fun!",
+        "phonetics_tip": "美式口语中 kind of 几乎都会连读弱化为 kinda /ˈkaɪn-də/。"
+      },
+      {
+        "sentence": "When I made small, {{sustainable changes}}, things I could keep doing, they tended to {{stick}}.",
+        "phonetics_tip": "tended to 里的 d 和 t 相邻时会吞音合并，听起来接近 /ˈten-dɪ-tə/。"
+      }
+    ]
+  },
+  "reading": {
+    "headline": "Why 30 Days Is the Sweet Spot for Everyday Change",
+    "lead": "基于 Matt Cutts 演讲核心观点与真实金句精编的深度精读短文，融入今日全部 8 个高频美式表达。",
+    "word_count": "265",
+    "paragraphs": [
+      {
+        "en": "A few years ago, Matt Cutts felt like he was stuck in a rut. Every weekday looked identical: commute, answer emails, grab dinner, and repeat. Hoping to shake things up, he decided to follow in the footsteps of documentary filmmaker Morgan Spurlock and try something new for 30 days.",
+        "zh": "几年前，马特·卡ッツ觉得自己陷入了一成不变的瓶颈。每个工作日都如出一辙：通勤、回邮件、随便吃晚饭，周而复始。为了打破沉闷，他决定效仿纪录片导演摩根·斯普尔洛克的做法，每 30 天尝试一件新事物。"
+      },
+      {
+        "en": "The idea is refreshingly simple. Think about something you have always wanted to add to your routine—or a habit you want to cut out, like scrolling late at night or eating too much sugar—and give it a shot for the next 30 days. It turns out 30 days is just about the right amount of time to test a habit without feeling overwhelmed.",
+        "zh": "这个点子简单得令人耳目一新。想一件你一直想加入日常的事——或者一个你想戒掉的习惯，比如深夜刷手机、吃太多糖——然后在接下来的 30 天里试试看。结果发现，30 天刚好够你检验一个习惯，又不会让你感到压力过大。"
+      },
+      {
+        "en": "Almost immediately, Matt noticed two surprising shifts. First, instead of the months flying by, forgotten, his days became much more memorable. Taking one photo a day gave him a clear snapshot of where he was and what he felt. Second, his self-confidence grew. Finishing small daily promises turned him from a desk-dwelling computer nerd into the kind of guy who bikes to work—for fun.",
+        "zh": "几乎立刻，马特注意到了两个意想不到的变化。首先，日子不再一晃而过、毫无印象，时间变得格外鲜活难忘。每天拍一张照片，让他清楚记得自己当时身在何处、心境如何。其次，他的自信心提升了。兑现一个个每日小承诺，让他从整天伏案的电脑宅男，变成了会为了好玩而骑车上班的人。"
+      },
+      {
+        "en": "Of course, not every huge challenge lasted forever. Writing a 50,000-word novel in a month was thrilling, yet exhausting. What Matt really learned was that when he made small, sustainable changes—things he could realistically keep doing—they tended to stick. The next 30 days are going to pass whether you like it or not, so why not try something you have always wanted to do?",
+        "zh": "当然，并不是每个宏大的挑战都能永远持续。一个月写完五万字小说固然刺激，但也令人筋疲力尽。马特真正领悟到的是：只有做出微小、可持续的改变——那些你现实中能一直做下去的事——它们才往往能坚持下来。不管你愿不愿意，接下来的 30 天都会过去，那何不趁此试试你一直想做的事呢？"
+      }
+    ],
+    "questions": [
+      {
+        "question": "In Paragraph 1, what does the phrase \"shake things up\" most closely mean in everyday English?",
+        "options": [
+          "To feel nervous before a speech",
+          "To make big or refreshing changes to break a boring routine",
+          "To argue with coworkers about daily schedules",
+          "To clean up a messy apartment"
+        ],
+        "answer_index": 1,
+        "explanation": "shake things up 是非常地道的美式口语，意思是“打破常规、来点新花样，让沉闷的局面焕然一新”。"
+      },
+      {
+        "question": "Why does the passage contrast writing a 50,000-word novel with smaller daily habits?",
+        "options": [
+          "To show that intense sprints are fun once, whereas modest habits are what actually last.",
+          "To argue that nobody should ever try creative writing.",
+          "To prove that 30 days is too short for any meaningful goal.",
+          "To suggest that biking is better for health than writing."
+        ],
+        "answer_index": 0,
+        "explanation": "通过对比“高强度冲刺式写小说”和“微小可持续的日常微习惯”，突出后者才能真正 stick（固化为长期习惯）。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "stuck in a rut",
+      "ipa": "/stʌk ɪn ə rʌt/",
+      "pos": "idiom",
+      "zh": "陷入一成不变的乏味状态；陷入瓶颈",
+      "cet6_vs_native": {
+        "cet6": "My life is monotonous and lacks change.",
+        "native": "I feel like I'm totally stuck in a rut lately."
+      },
+      "ted_quote": {
+        "en": "A few years ago, I felt like I was stuck in a rut.",
+        "zh": "几年前，我觉得自己陷入了日复一日的停滞状态。"
+      },
+      "daily_example": {
+        "en": "Doing the same commute and eating the same lunch every day really puts me in a rut.",
+        "zh": "每天走一样的通勤路、吃一样的午饭，真让我觉得生活一潭死水。"
+      },
+      "usage_note": "rut 本义是“车辙”，stuck in a rut 画面感极强，常用来形容工作、作息或人际关系陷入机械重复。常用搭配：get out of a rut（走出瓶颈）。"
+    },
+    {
+      "term": "follow in someone's footsteps",
+      "ipa": "/ˈfɑːloʊ ɪn ... ˈfʊtsteps/",
+      "pos": "idiom",
+      "zh": "效仿某人的做法；步某人的后尘（多为褒义或幽默）",
+      "cet6_vs_native": {
+        "cet6": "I decided to imitate his method.",
+        "native": "I decided to follow in his footsteps and try it myself."
+      },
+      "ted_quote": {
+        "en": "I decided to follow in the footsteps of the great American philosopher, Morgan Spurlock.",
+        "zh": "我决定效仿伟大的美国“哲学家”摩根·斯普尔洛克的做法。"
+      },
+      "daily_example": {
+        "en": "My sister started meal-prepping on Sundays, so I'm following in her footsteps this month.",
+        "zh": "我姐开始周日做一周备餐，这个月我也打算照她的路子试一试。"
+      },
+      "usage_note": "日常聊习惯、职业或旅行攻略时都能用，带一点轻松致敬或幽默调侃的语气。"
+    },
+    {
+      "term": "it turns out (that)",
+      "ipa": "/ɪt tɜːrnz aʊt/",
+      "pos": "phrasal verb",
+      "zh": "结果发现；原来（常带有小惊喜或恍然大悟）",
+      "cet6_vs_native": {
+        "cet6": "As a result, I discovered that 30 days is enough.",
+        "native": "It turns out 30 days is just about the right amount of time."
+      },
+      "ted_quote": {
+        "en": "It turns out 30 days is just about the right amount of time to add a new habit.",
+        "zh": "结果发现，30 天刚好是养成一个新习惯的合适时间。"
+      },
+      "daily_example": {
+        "en": "I thought waking up at 6:30 would be awful, but it turns out I actually get way more done.",
+        "zh": "我本以为六点半起床会很痛苦，结果发现我效率高多了。"
+      },
+      "usage_note": "美式口语超高频过渡词！聊生活经历、反转剧情、分享发现时几乎天天用，口语里常省略 it 直接说 Turns out, ..."
+    },
+    {
+      "term": "cut out",
+      "ipa": "/kʌt aʊt/",
+      "pos": "phrasal verb",
+      "zh": "戒掉；停吃/停做（某种不健康或不需要的东西）",
+      "cet6_vs_native": {
+        "cet6": "I want to abandon or stop consuming sugar.",
+        "native": "I'm trying to cut out sugary drinks for 30 days."
+      },
+      "ted_quote": {
+        "en": "Think about a habit you want to subtract—like watching the news or eating sugar.",
+        "zh": "想想你想减掉的习惯——比如刷新闻或吃糖。"
+      },
+      "daily_example": {
+        "en": "I didn't cut out coffee completely; I just cut back to one cup in the morning.",
+        "zh": "我没完全戒咖啡，只是减量到每天早上喝一杯。"
+      },
+      "usage_note": "对比记忆一对黄金生活短语：cut out = 完全戒掉；cut back (on) = 减量、少吃/少做。"
+    },
+    {
+      "term": "fly by",
+      "ipa": "/flaɪ baɪ/",
+      "pos": "phrasal verb",
+      "zh": "（时间、周末、月份）飞逝、一晃而过",
+      "cet6_vs_native": {
+        "cet6": "Time passes very rapidly without being noticed.",
+        "native": "This whole month just flew by!"
+      },
+      "ted_quote": {
+        "en": "Instead of the months flying by, forgotten, the time was much more memorable.",
+        "zh": "几个月不再一晃而过、毫无印象，时间变得难忘多了。"
+      },
+      "daily_example": {
+        "en": "I can't believe it's Friday already—this week totally flew by.",
+        "zh": "真不敢相信已经周五了——这周过得也太快了。"
+      },
+      "usage_note": "比 time flies 更适合接具体时间单位：the weekend flew by / the years fly by / the commute flew by（通勤不知不觉就到了）。"
+    },
+    {
+      "term": "give it a shot",
+      "ipa": "/ɡɪv ɪt ə ʃɑːt/",
+      "pos": "idiom",
+      "zh": "试一试；不妨尝试一下（口语极自然）",
+      "cet6_vs_native": {
+        "cet6": "I will attempt to do it.",
+        "native": "Why not give it a shot for a month?"
+      },
+      "ted_quote": {
+        "en": "What are you waiting for? Give it a shot for the next 30 days.",
+        "zh": "还在等什么？接下来的 30 天不妨试一试。"
+      },
+      "daily_example": {
+        "en": "I've never tried oat milk in my latte before, so I'll give it a shot today.",
+        "zh": "我以前拿铁里没加过燕麦奶，今天试试看。"
+      },
+      "usage_note": "同义地道替换：give it a try / worth a shot（值得一试，如 It's worth a shot!）。"
+    },
+    {
+      "term": "sustainable",
+      "ipa": "/səˈsteɪnəbl/",
+      "pos": "adj.",
+      "zh": "可持续的；现实中能长期坚持下去的",
+      "cet6_vs_native": {
+        "cet6": "a change that can be maintained for a long period",
+        "native": "a small, sustainable change"
+      },
+      "ted_quote": {
+        "en": "When I made small, sustainable changes, things I could keep doing, they tended to stick.",
+        "zh": "当我做出微小、可持续的改变——那些我能一直做下去的事——它们往往能坚持下来。"
+      },
+      "daily_example": {
+        "en": "Studying three hours every night isn't sustainable, but 25 minutes on the subway definitely is.",
+        "zh": "每晚学三小时很难坚持，但在地铁上学 25 分钟绝对可持续。"
+      },
+      "usage_note": "六级常只在环保文章里见 sustainable（可持续发展），但美式日常生活极其常用它来形容作息、减肥、学习计划“能不能扛得住长期坚持”。"
+    },
+    {
+      "term": "stick (with / around)",
+      "ipa": "/stɪk/",
+      "pos": "verb",
+      "zh": "（习惯）固化、坚持下来；坚持做下去",
+      "cet6_vs_native": {
+        "cet6": "The new habit was successfully maintained.",
+        "native": "The new habit actually stuck!"
+      },
+      "ted_quote": {
+        "en": "Small, sustainable changes tended to stick.",
+        "zh": "微小而可持续的改变往往能坚持下来。"
+      },
+      "daily_example": {
+        "en": "I've tried journaling three times, and this is the first time it actually stuck.",
+        "zh": "我试过三次写日记，这是第一次真正坚持下来。"
+      },
+      "usage_note": "极简却超地道的动词用法！常用句型：make a habit stick（让习惯扎根）、stick with it（坚持下去）、stick to a routine（按作息走）。"
+    }
+  ],
+  "review_words": [],
+  "speaking": {
+    "scenario_title": "咖啡馆闲聊：摆脱“打工循环”，互相安利 30 天微习惯",
+    "scenario_setup": "周五下班后，Maya 和 Sam 在地铁口附近的咖啡馆小坐。Maya 抱怨最近生活一成不变，Sam 分享了刚看过的 Matt Cutts TED 演讲，并提议一起做个 30 天英语/作息挑战。",
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "en": "Honestly, I feel like I've been stuck in a rut lately. Work, subway, dinner, sleep—the whole month just flew by.",
+        "zh": "说真的，我最近觉得生活完全陷入死循环了。上班、地铁、晚饭、睡觉——一整个月一晃就过去了。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "I totally get that. Actually, I just watched this short TED talk by Matt Cutts about trying something new for 30 days.",
+        "zh": "我太懂了。其实我刚看了 Matt Cutts 一个很短的 TED 演讲，讲的就是每 30 天尝试一件新事物。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Oh yeah? What's the catch? Usually when I set big goals, I burn out in a week.",
+        "zh": "是吗？有什么门道？我平时立大 flag，通常一周就泄气了。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "That's the best part. He says big dramatic changes rarely last, but small, sustainable ones tend to stick. Like taking one photo a day, or cutting out late-night scrolling.",
+        "zh": "这正是妙处所在。他说大刀阔斧的改变很少能持久，但微小、可持续的改变往往能坚持下来。比如每天拍一张照，或者戒掉深夜刷手机。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Huh, that actually sounds doable. I've been wanting to brush up on my spoken English on the subway instead of mindlessly scrolling.",
+        "zh": "嗯，听起来倒真可行。我一直想在地铁上把英语口语捡起来，别再漫无目的地刷手机了。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Why not give it a shot for the next 30 days? It turns out 25 minutes a day adds up fast. Let's check in every Friday!",
+        "zh": "那接下来的 30 天何不试试看？其实每天 25 分钟积少成多特别快。我们每周五互相打卡怎么样！"
+      }
+    ],
+    "expressions": [
+      {
+        "function": "表达“最近生活陷入瓶颈/重复”",
+        "pattern": "I feel like I've been stuck in a rut lately.",
+        "casual": "I'm in such a rut right now—every day feels the same.",
+        "polite": "Lately, my routine has felt a bit repetitive, so I'm looking to mix things up.",
+        "tip": "和朋友吐槽用 stuck in a rut 最地道；和不太熟的同事或长辈聊，用 mix things up（调剂/换换节奏）更得体。"
+      },
+      {
+        "function": "顺口附和并表示共情",
+        "pattern": "I totally get that.",
+        "casual": "Ugh, I feel you. / Same here!",
+        "polite": "I completely understand what you mean.",
+        "tip": "告别千篇一律的 I agree with you。日常聊天用 I totally get that 或 I feel you 立刻拉近距离。"
+      },
+      {
+        "function": "鼓励别人“不妨试试看”",
+        "pattern": "Why not give it a shot?",
+        "casual": "Go for it—it's definitely worth a shot!",
+        "polite": "It might be worth trying for a couple of weeks to see how it feels.",
+        "tip": "worth a shot 是美剧高频表达，意思是“值得一试，反正也没什么损失”。"
+      },
+      {
+        "function": "评价一个计划“现实可行、不劝退”",
+        "pattern": "That actually sounds doable.",
+        "casual": "Okay, I can totally swing that.",
+        "polite": "That sounds very realistic and manageable.",
+        "tip": "doable（做得到的、可行的）是 CET-6 很少考但老外每天挂在嘴边的词，比 feasible 自然十倍！"
+      }
+    ],
+    "chinglish_fixes": [
+      {
+        "chinglish": "I want to insist on learning English every day.",
+        "native": "I want to stick with learning English every day.",
+        "why": "六级高频踩坑！insist on 是“固执坚持己见/执意要求”，表示“坚持某个习惯或计划”要用 stick with / keep up with。"
+      },
+      {
+        "chinglish": "Recently my life is very boring, every day is the same.",
+        "native": "I've been stuck in a rut lately—every day feels like a blur.",
+        "why": "boring 过于平淡；用 stuck in a rut + feels like a blur（日子糊成一团）画面感和地道程度直接拉满。"
+      },
+      {
+        "chinglish": "I plan to cancel my bad habit of playing phone at night.",
+        "native": "I'm trying to cut out late-night scrolling.",
+        "why": "习惯不能用 cancel（取消预约/订单），戒掉习惯用 cut out / kick the habit；刷手机不用 play phone，地道说法是 scroll / be on my phone。"
+      }
+    ],
+    "micro_task": "🚇 地铁 2 分钟轻声/默读实战：① 点击底部播放「生活对话」，跟读 Maya 和 Sam 的台词 2 遍，注意 stuck_in_a、turns_out、give_it_a 的连读；② 在心里用今天学的至少 2 个词块造一句属于你自己的真话（例如：\"I've been stuck in a rut lately, so I'm giving this 30-day English challenge a shot on the subway.\"）。"
+  }
+}
