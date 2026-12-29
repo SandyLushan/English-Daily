@@ -45,7 +45,9 @@ English-Daily/
 
 ## 手机端地铁离线使用指南
 
-1. 将本目录推送到你的 GitHub 仓库，并在仓库 `Settings -> Pages` 开启 GitHub Pages（Branch: `main`, Folder: `/ (root)`）。
-2. 在手机浏览器（iPhone 用 Safari / 安卓用 Chrome）打开 `https://<你的用户名>.github.io/<仓库名>/`。
-3. 点击浏览器分享按钮 → **添加到主屏幕**，桌面会出现独立的 `English Daily` 图标。
-4. 每天早上出门前（有 Wi-Fi 或 5G 时）点开当天课程，点击顶部 **「离线缓存本课（含音频）」**，进地铁没信号也能流畅听音频、做听写、翻词卡。
+- **手机专属网址**：https://sandylushan.github.io/English-Daily/
+- **GitHub 仓库**：https://github.com/SandyLushan/English-Daily
+
+1. 在手机浏览器（iPhone 用 Safari / 安卓用 Chrome）打开 `https://sandylushan.github.io/English-Daily/`。
+2. 点击浏览器分享按钮 → **添加到主屏幕**，桌面会出现独立的 `English Daily` 图标。
+3. 每天早上出门前（有 Wi-Fi 或 5G 时）点开当天课程，点击顶部 **「离线缓存本课（含音频）」**，进地铁没信号也能流畅听音频、做听写、翻词卡。
