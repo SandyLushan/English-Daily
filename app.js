@@ -1,5 +1,5 @@
 (() => {
-  const LESSON_CACHE_NAME = 'english-daily-lessons';
+  const LESSON_CACHE_NAME = 'english-daily-lessons-v2';
   const DONE_KEY = 'ed_completed_days_v1';
   const VOCAB_KEY = 'ed_saved_vocab_v1';
   const THEME_KEY = 'ed_theme_v1';
@@ -132,8 +132,13 @@
     if (!('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
+    const voices = window.speechSynthesis.getVoices() || [];
+    const preferred =
+      voices.find((v) => /en[-_]US/i.test(v.lang) && /(Ava|Samantha.*Enhanced|Siri|Google US|Aria|Jenny)/i.test(v.name)) ||
+      voices.find((v) => /en[-_]US/i.test(v.lang));
+    if (preferred) u.voice = preferred;
     u.lang = 'en-US';
-    u.rate = 0.92;
+    u.rate = 0.94;
     window.speechSynthesis.speak(u);
   }
 
@@ -271,7 +276,14 @@
       ...t,
       url: `./lessons/${slug}/${t.file}`
     }));
-    const assetUrls = [jsonUrl, ...tracks.map((t) => t.url)];
+    const cuesUrl = `./lessons/${slug}/audio/cues.json`;
+    let cues = {};
+    try {
+      const cuesRes = await fetch(cuesUrl);
+      if (cuesRes.ok) cues = (await cuesRes.json()).tracks || {};
+    } catch {}
+
+    const assetUrls = [jsonUrl, cuesUrl, ...tracks.map((t) => t.url)];
 
     const cacheBtn = document.getElementById('cache-btn');
     if (await isLessonCached(assetUrls)) {
@@ -301,7 +313,7 @@
     });
 
     // Audio player setup
-    const audioApi = initAudioDock(tracks);
+    const audioApi = initAudioDock(tracks, cues);
 
     // Render all 4 modules
     renderListening(panels.listening, lesson, audioApi);
@@ -310,7 +322,7 @@
     renderSpeaking(panels.speaking, lesson, slug, audioApi);
   }
 
-  function initAudioDock(tracks) {
+  function initAudioDock(tracks, cues = {}) {
     const audio = document.getElementById('audio-el');
     const pillsEl = document.getElementById('track-pills');
     const playBtn = document.getElementById('audio-play');
@@ -325,18 +337,43 @@
     const speeds = [0.75, 0.85, 1.0, 1.15];
     let speedIdx = 2;
     let activeId = tracks[0]?.id || null;
+    let clipStopAt = null;
 
-    function selectTrack(id, autoplay = false) {
+    function selectTrack(id, autoplay = false, seekTo = null, stopAt = null) {
       const tr = tracks.find((t) => t.id === id) || tracks[0];
       if (!tr) return;
+      clipStopAt = stopAt;
+      const switching = activeId !== tr.id || !audio.src;
       activeId = tr.id;
-      audio.src = tr.url;
-      audio.playbackRate = speeds[speedIdx];
       nameEl.textContent = tr.label;
       pillsEl.querySelectorAll('.track-pill').forEach((p) =>
         p.classList.toggle('active', p.dataset.trackId === tr.id)
       );
-      if (autoplay) audio.play().catch(() => {});
+
+      const startPlayback = () => {
+        audio.playbackRate = speeds[speedIdx];
+        if (seekTo !== null) audio.currentTime = seekTo;
+        if (autoplay) audio.play().catch(() => {});
+      };
+
+      if (switching) {
+        audio.src = tr.url;
+        audio.load();
+        if (seekTo !== null || autoplay) {
+          audio.addEventListener('loadedmetadata', startPlayback, { once: true });
+        }
+      } else {
+        startPlayback();
+      }
+    }
+
+    function playCue(trackId, index, fallbackText = '') {
+      const seg = cues?.[trackId]?.[index];
+      if (seg) {
+        selectTrack(trackId, true, seg.start, seg.end + 0.08);
+      } else if (fallbackText) {
+        speakText(fallbackText);
+      }
     }
 
     pillsEl.innerHTML = tracks
@@ -352,17 +389,20 @@
     if (tracks.length) selectTrack(tracks[0].id, false);
 
     playBtn.addEventListener('click', () => {
+      clipStopAt = null;
       if (audio.paused) audio.play().catch(() => {});
       else audio.pause();
     });
     audio.addEventListener('play', () => { playBtn.textContent = '⏸'; });
     audio.addEventListener('pause', () => { playBtn.textContent = '▶'; });
-    audio.addEventListener('ended', () => { playBtn.textContent = '▶'; });
+    audio.addEventListener('ended', () => { clipStopAt = null; playBtn.textContent = '▶'; });
 
     backBtn.addEventListener('click', () => {
+      clipStopAt = null;
       audio.currentTime = Math.max(0, audio.currentTime - 5);
     });
     fwdBtn.addEventListener('click', () => {
+      clipStopAt = null;
       audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 5);
     });
     speedBtn.addEventListener('click', () => {
@@ -378,12 +418,17 @@
     audio.addEventListener('timeupdate', () => {
       curEl.textContent = formatTime(audio.currentTime);
       if (!range.matches(':active')) range.value = audio.currentTime;
+      if (clipStopAt !== null && audio.currentTime >= clipStopAt) {
+        audio.pause();
+        clipStopAt = null;
+      }
     });
     range.addEventListener('input', () => {
+      clipStopAt = null;
       audio.currentTime = Number(range.value);
     });
 
-    return { selectTrack };
+    return { selectTrack, playCue };
   }
 
   function renderQuizHtml(questions, prefix) {
@@ -502,8 +547,12 @@
 
     const parasHtml = (R.paragraphs || [])
       .map(
-        (p) => `
+        (p, idx) => `
         <div class="paragraph-block">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <span class="badge badge-muted">第 ${idx + 1} 段</span>
+            <button class="btn btn-sm" data-para-play="${idx}">🔊 听本段</button>
+          </div>
           <p class="en-text">${highlightTerms(p.en)}</p>
           <p class="zh-text reading-zh hidden">${escapeHtml(p.zh)}</p>
         </div>`
@@ -534,6 +583,9 @@
 
     bindQuizEvents(container);
     container.querySelector('#reading-play-btn')?.addEventListener('click', () => audioApi.selectTrack('ted_normal', true));
+    container.querySelectorAll('[data-para-play]').forEach((b) =>
+      b.addEventListener('click', () => audioApi.playCue('ted_normal', Number(b.dataset.paraPlay)))
+    );
     const zhBtn = container.querySelector('#toggle-reading-zh');
     zhBtn?.addEventListener('click', () => {
       const zhEls = container.querySelectorAll('.reading-zh');
@@ -559,7 +611,7 @@
                 <div class="vocab-ipa">${escapeHtml(v.ipa || '')} · ${escapeHtml(v.pos || '')} · <strong>${escapeHtml(v.zh)}</strong></div>
               </div>
               <div style="display:flex;gap:6px;">
-                <button class="btn btn-sm" data-speak="${escapeHtml(v.term)}">🔊</button>
+                <button class="btn btn-sm" data-vocab-play="${idx}" data-speak="${escapeHtml(v.term)}">🔊 朗读</button>
                 <button class="btn btn-sm ${isSaved ? 'btn-success' : ''}" data-save-idx="${idx}">${isSaved ? '★ 已收藏' : '☆ 收藏'}</button>
               </div>
             </div>
@@ -617,8 +669,8 @@
       ${reviewHtml}`;
 
     container.querySelector('#play-vocab-drill')?.addEventListener('click', () => audioApi.selectTrack('vocab_drill', true));
-    container.querySelectorAll('[data-speak]').forEach((b) =>
-      b.addEventListener('click', () => speakText(b.dataset.speak))
+    container.querySelectorAll('[data-vocab-play]').forEach((b) =>
+      b.addEventListener('click', () => audioApi.playCue('vocab_drill', Number(b.dataset.vocabPlay), b.dataset.speak))
     );
     container.querySelectorAll('[data-save-idx]').forEach((b) => {
       b.addEventListener('click', () => {
@@ -638,8 +690,8 @@
       .map(
         (d, idx) => `
         <div class="dialogue-line ${idx % 2 === 1 ? 'alt' : ''}">
-          <div class="speaker-tag">${escapeHtml(d.speaker)}</div>
-          <div class="bubble">
+          <div class="speaker-tag">${escapeHtml(d.speaker)} · 点击气泡听单句复读 🔊</div>
+          <div class="bubble" data-dlg-play="${idx}">
             <div>${escapeHtml(d.en)}</div>
             <div class="muted dlg-zh hidden" style="margin-top:4px;font-size:13px;">${escapeHtml(d.zh)}</div>
           </div>
@@ -707,6 +759,13 @@
       </div>`;
 
     container.querySelector('#play-dialogue-btn')?.addEventListener('click', () => audioApi.selectTrack('dialogue', true));
+    container.querySelectorAll('[data-dlg-play]').forEach((b) =>
+      b.addEventListener('click', () => {
+        container.querySelectorAll('.bubble.playing').forEach((el) => el.classList.remove('playing'));
+        b.classList.add('playing');
+        audioApi.playCue('dialogue', Number(b.dataset.dlgPlay));
+      })
+    );
     const dlgZhBtn = container.querySelector('#toggle-dlg-zh');
     dlgZhBtn?.addEventListener('click', () => {
       const els = container.querySelectorAll('.dlg-zh');

@@ -28,11 +28,13 @@ def main() -> None:
         data = json.loads(lesson_file.read_text(encoding="utf-8"))
         day_slug = lesson_file.parent.name
         audio_dir = lesson_file.parent / "audio"
-        audio_files = (
-            sorted(f"lessons/{day_slug}/audio/{p.name}" for p in audio_dir.glob("*.m4a"))
-            if audio_dir.exists()
-            else []
-        )
+        audio_files = []
+        if audio_dir.exists():
+            audio_files = sorted(
+                f"lessons/{day_slug}/audio/{p.name}"
+                for p in audio_dir.iterdir()
+                if p.suffix in {".m4a", ".json"}
+            )
         items.append(
             {
                 "day": data.get("day"),

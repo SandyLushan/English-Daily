@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'english-daily-v1-202612291055';
+const CACHE_VERSION = 'english-daily-v1-202612291313';
 const APP_SHELL = [
   './',
   './index.html',
@@ -17,12 +17,14 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
 
+const LESSON_CACHE = 'english-daily-lessons-v2';
+
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== CACHE_VERSION && !k.startsWith('english-daily-lessons'))
+          .filter((k) => k !== CACHE_VERSION && k !== LESSON_CACHE)
           .map((k) => caches.delete(k))
       )
     )
@@ -45,7 +47,7 @@ self.addEventListener('fetch', (event) => {
         return fetch(request).then((response) => {
           if (response.ok) {
             const copy = response.clone();
-            caches.open('english-daily-lessons').then((cache) => cache.put(request, copy));
+            caches.open(LESSON_CACHE).then((cache) => cache.put(request, copy));
           }
           return response;
         });

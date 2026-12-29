@@ -484,10 +484,26 @@ a {
   padding: 11px 14px;
   border-radius: 14px;
   font-size: 15.5px;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.bubble:active {
+  transform: scale(0.99);
+}
+
+.bubble.playing {
+  border-color: var(--accent);
 }
 
 .dialogue-line.alt .bubble {
   background: var(--accent-soft);
+}
+
+.para-play-btn {
+  margin-left: 6px;
+  vertical-align: middle;
 }
 
 /* Chinglish Upgrade */
