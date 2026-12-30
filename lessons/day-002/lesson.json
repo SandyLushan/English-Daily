@@ -1,0 +1,437 @@
+{
+  "day": 2,
+  "date": "2026-12-30",
+  "stage": "Stage 1｜日常起居与习惯能量",
+  "life_scene": "熬夜、失眠、早起犯困与精力恢复",
+  "title": "总靠咖啡硬撑？把睡眠当成你的日常超能力",
+  "estimated_minutes": "25-30",
+  "ted": {
+    "title": "Sleep is your superpower",
+    "speaker": "Matt Walker",
+    "duration": "19:19",
+    "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower",
+    "context": "神经科学家、加州大学伯克利分校睡眠中心主任 Matt Walker 用震撼实验揭示：睡眠不是可有可无的奢侈品，而是维持记忆力、免疫力与心血管健康的底层超能力。"
+  },
+  "audio_tracks": [
+    {
+      "id": "ted_normal",
+      "label": "TED精读 常速",
+      "file": "audio/ted_excerpt_normal.m4a"
+    },
+    {
+      "id": "ted_slow",
+      "label": "TED精读 慢速",
+      "file": "audio/ted_excerpt_slow.m4a"
+    },
+    {
+      "id": "dialogue",
+      "label": "生活对话",
+      "file": "audio/dialogue_normal.m4a"
+    },
+    {
+      "id": "vocab_drill",
+      "label": "词汇跟读",
+      "file": "audio/vocab_drill.m4a"
+    }
+  ],
+  "listening": {
+    "ted_focus_note": "有网时推荐直接点上方按钮看 19分19秒完整原片。重点精听 0:00–5:30（记忆“保存键”与 40% 学习赤字实验）及 6:00–9:30（免疫细胞与夏令时心脏数据），感受美式科普演讲里清晰的数字重音与连读。",
+    "comprehension_questions": [
+      {
+        "question": "According to Matt Walker, why do we need sleep both BEFORE and AFTER learning?",
+        "options": [
+          "To lower stress before an exam and wake up earlier afterward.",
+          "To prepare the brain like a dry sponge to soak up info, and then hit the save button on new memories.",
+          "To replace morning coffee and cut down on total study hours.",
+          "To keep our body temperature high throughout the workday."
+        ],
+        "answer_index": 1,
+        "explanation": "Matt Walker 指出：学前睡觉让大脑像干海绵一样吸收（soak up）新信息；学后睡觉则是按下“保存键”（hit the save button），防止刚学的内容遗忘。"
+      },
+      {
+        "question": "In the lab experiment, how much of a deficit in forming new memories did sleep-deprived participants experience?",
+        "options": [
+          "About 10%",
+          "About 24%",
+          "About 40%",
+          "About 70%"
+        ],
+        "answer_index": 2,
+        "explanation": "实验对比了整夜安睡组与整夜剥夺睡眠组，结果缺觉组（sleep-deprived individuals）形成新记忆的能力出现了高达 40% 的断崖式下降。"
+      },
+      {
+        "question": "What does the global daylight saving time experiment show when people lose just one hour of sleep in the spring?",
+        "options": [
+          "Heart attacks rise by 24% the following day.",
+          "Immune killer cells bounce back by 21%.",
+          "People automatically fall asleep earlier the next week.",
+          "Memory capacity drops by 70% for the entire month."
+        ],
+        "answer_index": 0,
+        "explanation": "每年春季夏令时少睡 1 小时，次日心脏病发作率上升 24%；而秋季多睡 1 小时，次日则下降 21%。"
+      }
+    ],
+    "cloze_items": [
+      {
+        "sentence": "Have you ever tried to {{pull an all-nighter}} before a big exam or work deadline, thinking you could just {{catch up on sleep}} over the weekend?",
+        "phonetics_tip": "pull an all-nighter 连读为 /pʊ-lə-nɔːl-ˈnaɪtər/；catch up on 连读为 /kæ-tʃʌ-pɑːn/。"
+      },
+      {
+        "sentence": "Before learning, a rested brain acts like a dry sponge ready to {{soak up}} new information.",
+        "phonetics_tip": "soak up 连读为 /soʊ-kʌp/；acts like 中 -ts 常简化为 /æks laɪk/。"
+      },
+      {
+        "sentence": "After learning, you also need sleep to {{hit the save button}} on those fresh memories so they do not fade away.",
+        "phonetics_tip": "hit the 里的 t 常作不送气停顿音；button 在美音里常弱读为喉塞音 /ˈbʌʔn̩/。"
+      },
+      {
+        "sentence": "When you get only four hours of sleep, 70% of your natural killer cells drop in activity, leaving your body severely {{compromised}}.",
+        "phonetics_tip": "four hours 连读带出轻微卷舌过渡 /fɔːr-aʊərz/；get only 里的 t 易闪音浊化接近 /d/。"
+      },
+      {
+        "sentence": "So if you have been {{running on fumes}}, know when to {{call it a night}}—sleep is a {{nonnegotiable}} biological necessity.",
+        "phonetics_tip": "running on 连读为 /ˈrʌnɪŋ-ɑːn/；call it a 连读为 /ˈkɔː-lɪ-ɾə/，t 弱化成美式闪音。"
+      }
+    ]
+  },
+  "reading": {
+    "headline": "Stop Running on Fumes: Why Sleep Is Your Real Superpower",
+    "lead": "基于 Matt Walker 演讲核心实验与真实金句精编的深度精读短文，融入今日全部 9 个高频美式表达。",
+    "word_count": "254",
+    "paragraphs": [
+      {
+        "en": "Have you ever tried to pull an all-nighter before a big exam or work deadline, thinking you could just catch up on sleep over the weekend? Sleep scientist Matt Walker warns that sleep is not a luxury—it is your life-support system and Mother Nature's best effort yet at immortality.",
+        "zh": "你有没有试过在大考或工作截止日前通宵熬夜，以为周末补觉就能补回来？睡眠科学家马特·沃克提醒我们：睡眠不是奢侈品，而是你的生命维持系统，也是大自然迄今为止在“永生”这件事上做出的最大努力。"
+      },
+      {
+        "en": "Walker explains that sleep shapes your brain both before and after you learn. Before learning, a rested brain acts like a dry sponge ready to soak up new information. Without sleep, your memory circuits become waterlogged, making it nearly impossible to absorb anything new. After learning, you also need sleep to hit the save button on those fresh memories so they do not fade away. In his lab experiment, sleep-deprived participants suffered a staggering 40% deficit in their ability to form new memories.",
+        "zh": "沃克解释说，睡眠在学习前和学习后都在重塑你的大脑。学前充足的睡眠让大脑像一块干海绵，随时准备吸收新信息；没有睡眠，大脑的记忆回路就会像吸饱了水一样“积水”，几乎无法再吸收任何新东西。学完之后，你同样需要睡眠来为这些新记忆按下“保存键”，免得它们消散。在他的实验室研究中，睡眠被剥夺的受试者在形成新记忆的能力上出现了惊人的 40% 赤字。"
+      },
+      {
+        "en": "The physical toll is just as alarming. When you get only four hours of sleep, 70% of your natural killer cells drop in activity, leaving your body severely compromised. Even losing a single hour matters. Twice a year, daylight saving time creates a global experiment: when people lose one hour of sleep in the spring, heart attacks spike 24% the next day, while gaining an hour in the fall brings a 21% drop.",
+        "zh": "身体承受的代价同样惊人。当你每晚只睡四小时，体内 70% 的自然杀伤细胞活性都会骤降，让身体免疫防线严重受损。哪怕只少睡一小时也至关重要。每年两次的夏令时就像一场全球实验：春季少睡一小时后，次日心脏病发作率会飙升 24%；而秋季多睡一小时，次日则会下降 21%。"
+      },
+      {
+        "en": "So if you have been running on fumes and surviving on iced coffee, it may be time to change your routine. Keep your bedroom cool, stick to a regular bedtime, and know when to call it a night—sleep is a nonnegotiable biological necessity, and it really is your superpower.",
+        "zh": "所以，如果你最近一直靠最后一口气硬撑、全靠冰咖啡续命，或许是时候调整作息了。保持卧室凉爽、固定就寝时间，并且懂得何时收工睡觉——睡眠是一条没得商量的生理底线，也是你真正的超能力。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "In Paragraph 2, why does the passage compare a sleep-deprived brain to a \"waterlogged\" sponge?",
+        "options": [
+          "Because drinking too much water before bed ruins deep sleep.",
+          "Because an overtired brain can no longer soak up new information effectively.",
+          "Because vivid dreams make the brain feel heavy in the morning.",
+          "Because memory circuits work best right after taking a shower."
+        ],
+        "answer_index": 1,
+        "explanation": "前文把睡饱的大脑比作“干海绵”（dry sponge），缺觉的大脑则像吸饱水的海绵（waterlogged），再也吸收不进新信息。"
+      },
+      {
+        "question": "What does the phrase \"running on fumes\" in Paragraph 4 most closely mean?",
+        "options": [
+          "Driving to work instead of taking the subway",
+          "Exercising outdoors despite heavy traffic",
+          "Barely keeping going when your energy is almost completely empty",
+          "Drinking warm milk to fall asleep faster"
+        ],
+        "answer_index": 2,
+        "explanation": "run on fumes 原意是汽车油箱见底、靠最后一点油气勉强行驶，日常口语用来形容人精力耗尽、靠意志力或咖啡硬撑。"
+      },
+      {
+        "question": "Which takeaway best matches Matt Walker's practical advice in Paragraph 4?",
+        "options": [
+          "Catch up on all lost weekday sleep by sleeping until noon on Sunday.",
+          "Drink extra iced coffee whenever you pull an all-nighter.",
+          "Treat sleep as a nonnegotiable priority with a cool bedroom and a steady schedule.",
+          "Avoid studying anything new in the afternoon."
+        ],
+        "answer_index": 2,
+        "explanation": "第 4 段给出三条实在建议：卧室保持凉爽（keep your bedroom cool）、规律作息（regular bedtime）、按时收工睡觉（call it a night），把睡眠当作不可妥协的生理必需。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "pull an all-nighter",
+      "ipa": "/pʊl ən ɔːl ˈnaɪtər/",
+      "pos": "idiom",
+      "zh": "通宵熬夜（赶工、复习或刷夜）",
+      "cet6_vs_native": {
+        "cet6": "stay awake for the entire night to finish work",
+        "native": "I had to pull an all-nighter to finish the deck."
+      },
+      "ted_quote": {
+        "en": "A 40% deficit in learning abilities was experienced by the sleep-deprived individuals.",
+        "zh": "睡眠被剥夺的受试者在学习能力上出现了高达 40% 的缺口。"
+      },
+      "daily_example": {
+        "en": "I'm too old to pull an all-nighter anymore—it takes me three days to recover.",
+        "zh": "我真是熬不动大通宵了，熬一次得缓整整三天。"
+      },
+      "usage_note": "英语母语者几乎不说 stay up all the night，赶工/备考通宵一律用 pull an all-nighter，动词固定搭配 pull。"
+    },
+    {
+      "term": "soak up",
+      "ipa": "/soʊk ʌp/",
+      "pos": "phrasal verb",
+      "zh": "（像海绵一样）充分吸收（知识、阳光、氛围）",
+      "cet6_vs_native": {
+        "cet6": "absorb new information rapidly",
+        "native": "A rested brain can easily soak up new information."
+      },
+      "ted_quote": {
+        "en": "You also need sleep before learning, to actually prepare your brain almost like a dry sponge ready to initially soak up new information.",
+        "zh": "你在学习前也需要睡眠，好让大脑像一块干海绵一样，准备好充分吸收新信息。"
+      },
+      "daily_example": {
+        "en": "Let's sit outside during lunch and soak up some sunshine.",
+        "zh": "午休咱们去外面坐会儿，晒晒太阳充充电吧。"
+      },
+      "usage_note": "比学术词 absorb 生动得多！日常高频搭配：soak up knowledge（汲取知识）、soak up the sun（晒太阳）、soak up the vibe（感受氛围）。"
+    },
+    {
+      "term": "hit the save button",
+      "ipa": "/hɪt ðə seɪv ˈbʌtn/",
+      "pos": "idiom",
+      "zh": "按下“保存键”（及时存档、巩固记忆）",
+      "cet6_vs_native": {
+        "cet6": "consolidate newly learned memories",
+        "native": "Sleep helps your brain hit the save button on what you learned."
+      },
+      "ted_quote": {
+        "en": "You need sleep after learning to essentially hit the save button on those new memories so that you don't forget.",
+        "zh": "学完之后你需要睡眠，本质上就是为这些新记忆按下“保存键”，免得遗忘。"
+      },
+      "daily_example": {
+        "en": "Before you shut down your laptop, make sure you hit the save button on that report.",
+        "zh": "关电脑前记得把那份报告点一下保存。"
+      },
+      "usage_note": "口语里“按某个按钮”常用 hit the ... button（如 hit the snooze button 按掉贪睡闹钟），比 press 更随性自然。"
+    },
+    {
+      "term": "sleep-deprived",
+      "ipa": "/sliːp dɪˈpraɪvd/",
+      "pos": "adj.",
+      "zh": "严重缺觉的；睡眠不足的",
+      "cet6_vs_native": {
+        "cet6": "suffering from a lack of sleep",
+        "native": "I'm way too sleep-deprived to make big decisions today."
+      },
+      "ted_quote": {
+        "en": "We assigned them to one of two experimental groups: a sleep group, and a sleep-deprivation group.",
+        "zh": "我们将受试者分成两个实验组：正常睡眠组，以及睡眠剥夺组。"
+      },
+      "daily_example": {
+        "en": "New parents are almost always sleep-deprived during the first few months.",
+        "zh": "新手爸妈头几个月几乎天天都缺觉。"
+      },
+      "usage_note": "高频合成形容词，名词形式是 sleep deprivation（睡眠剥夺/长期缺觉）。"
+    },
+    {
+      "term": "compromised",
+      "ipa": "/ˈkɑːmprəmaɪzd/",
+      "pos": "adj.",
+      "zh": "受损的；被削弱的；存在隐患的（健康/安全/免疫）",
+      "cet6_vs_native": {
+        "cet6": "weakened or damaged",
+        "native": "Lack of sleep leaves your immune system severely compromised."
+      },
+      "ted_quote": {
+        "en": "If you only get four hours of sleep, 70% of those natural killer cells are destroyed or rendered inactive, leaving your immune system severely compromised.",
+        "zh": "如果你只睡四小时，70% 的自然杀伤细胞都会失去活性，让你的免疫系统严重受损。"
+      },
+      "daily_example": {
+        "en": "When you're stressed and exhausted, your focus is definitely compromised.",
+        "zh": "人一焦虑又疲惫，专注力肯定会大打折扣。"
+      },
+      "usage_note": "CET-6 只重点考 compromise 的“妥协”义，但美式新闻、健康与职场口语极其常用 compromise(d) 表示“免疫力/判断力/账号安全受损”。"
+    },
+    {
+      "term": "nonnegotiable",
+      "ipa": "/ˌnɑːnnɪˈɡoʊʃəbl/",
+      "pos": "adj.",
+      "zh": "没得商量的；不可妥协的底线",
+      "cet6_vs_native": {
+        "cet6": "absolutely essential and cannot be changed",
+        "native": "Seven hours of sleep is nonnegotiable for me."
+      },
+      "ted_quote": {
+        "en": "Sleep is a nonnegotiable biological necessity... It is your superpower.",
+        "zh": "睡眠是一条不可妥协的生理必需品……它就是你的超能力。"
+      },
+      "daily_example": {
+        "en": "Taking a 15-minute walk after dinner is a nonnegotiable part of my evening.",
+        "zh": "晚饭后散步 15 分钟是我每晚雷打不动的习惯。"
+      },
+      "usage_note": "既可放名词前（a nonnegotiable rule），也可作表语或复数名词 nonnegotiables（个人底线/原则）。"
+    },
+    {
+      "term": "catch up on (sleep)",
+      "ipa": "/kætʃ ʌp ɑːn/",
+      "pos": "phrasal verb",
+      "zh": "补觉；补回（落下的工作、剧集或近况）",
+      "cet6_vs_native": {
+        "cet6": "make up for the sleep I missed",
+        "native": "I just need to catch up on sleep this weekend."
+      },
+      "ted_quote": {
+        "en": "In the spring, when we lose one hour of sleep, we see a subsequent 24% increase in heart attacks that following day.",
+        "zh": "到了春季，当我们少睡一小时，次日心脏病发作率就会紧接着上升 24%。"
+      },
+      "daily_example": {
+        "en": "Let's grab coffee Friday so we can catch up on everything!",
+        "zh": "周五约杯咖啡吧，咱俩好好叙叙旧、同步下近况！"
+      },
+      "usage_note": "超级万能短语动词：catch up on sleep（补觉）、catch up on emails（补回积压邮件）、catch up on a show（追平剧集）。"
+    },
+    {
+      "term": "run on fumes",
+      "ipa": "/rʌn ɑːn fjuːmz/",
+      "pos": "idiom",
+      "zh": "靠最后一口气硬撑；精力见底勉强运转",
+      "cet6_vs_native": {
+        "cet6": "continue working despite extreme exhaustion",
+        "native": "I'm completely running on fumes right now."
+      },
+      "ted_quote": {
+        "en": "Sleep is your life-support system and Mother Nature's best effort yet at immortality.",
+        "zh": "睡眠是你的生命维持系统，也是大自然迄今为止对“永生”的最大努力。"
+      },
+      "daily_example": {
+        "en": "By Thursday afternoon, half the office is running on fumes and cold brew.",
+        "zh": "一到周四下午，办公室一半人都在靠一口仙气和冷萃咖啡硬撑。"
+      },
+      "usage_note": "fumes 是“汽油挥发气”。油箱见底只剩油气时勉强开，引申为“人快没电了还在硬顶”，美式日常吐槽必备！"
+    },
+    {
+      "term": "call it a night",
+      "ipa": "/kɔːl ɪt ə naɪt/",
+      "pos": "idiom",
+      "zh": "今晚到此为止；收工洗洗睡了",
+      "cet6_vs_native": {
+        "cet6": "stop working and go to sleep for the night",
+        "native": "It's 11:30—let's call it a night."
+      },
+      "ted_quote": {
+        "en": "Without sleep, the memory circuits of the brain essentially become waterlogged, as it were, and you can't absorb new memories.",
+        "zh": "没有睡眠，大脑的记忆回路就会彻底“积水”，让你无法吸收新记忆。"
+      },
+      "daily_example": {
+        "en": "I'm going to finish this last paragraph and call it a night.",
+        "zh": "我把最后这一段写完就收工睡觉。"
+      },
+      "usage_note": "白天结束工作说 call it a day（今天就到这儿），晚上准备结束活动或睡觉说 call it a night，一字之差超级地道。"
+    }
+  ],
+  "review_words": [
+    {
+      "term": "stuck in a rut",
+      "from_day": 1,
+      "zh": "陷入一成不变的瓶颈",
+      "quick_prompt": "复现造句：作息天天一样、越睡越累？→ My sleep schedule has been stuck in a rut lately."
+    },
+    {
+      "term": "it turns out (that)",
+      "from_day": 1,
+      "zh": "结果发现；原来",
+      "quick_prompt": "复现造句：原以为少睡能挤出时间，结果效率暴跌 → It turns out pulling an all-nighter actually slows me down."
+    },
+    {
+      "term": "cut out",
+      "from_day": 1,
+      "zh": "戒掉；停做",
+      "quick_prompt": "复现造句：下午三点后戒掉咖啡 → I'm trying to cut out afternoon coffee so I can fall asleep faster."
+    }
+  ],
+  "speaking": {
+    "scenario_title": "早高峰咖啡角：吐槽昨晚熬夜硬撑，聊聊如何找回睡眠超能力",
+    "scenario_setup": "周三一早，Maya 端着一大杯冰美式在茶水间打哈欠。Sam 一眼看出她昨晚又熬夜赶工了，两人顺势聊起 Matt Walker 的睡眠 TED 演讲，并约定今晚按时收工睡觉。",
+    "dialogue": [
+      {
+        "speaker": "Maya",
+        "en": "Ugh, I'm completely running on fumes today. I pulled an all-nighter finishing those slides, and now my brain feels totally waterlogged.",
+        "zh": "唉，我今天完全是靠一口仙气硬撑着。昨晚为了赶那份 PPT 熬了个通宵，现在脑子像糊住了一样。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Ouch, no wonder you're clutching that giant iced coffee. How many hours did you get?",
+        "zh": "天哪，难怪你死死攥着那大杯冰美式。你昨晚才睡了几个小时？"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Maybe four? I keep telling myself I'll just catch up on sleep this weekend, though it never really works.",
+        "zh": "大概四小时吧？我总安慰自己周末再补觉，但好像从来也没真补回来过。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Actually, I just watched Matt Walker's TED talk on sleep. It turns out you can't really pay off sleep debt on Saturday—and being sleep-deprived tanks your focus and leaves your immune system compromised.",
+        "zh": "其实我刚看了 Matt Walker 关于睡眠的 TED 演讲。原来睡眠债周末还真还不上——而且严重缺觉会让专注力暴跌，还会拖垮免疫力。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Great, so coffee isn't saving me after all. Did he say what actually helps?",
+        "zh": "行吧，看来咖啡也救不了我。那他有说到底怎么做才管用吗？"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Yeah—regularity is huge, plus keeping your bedroom cool so your body can wind down. He calls sleep a nonnegotiable biological necessity.",
+        "zh": "有啊——作息规律最关键，还有把卧室调凉爽一点，方便身体放松进入睡眠。他管睡眠叫“没得商量的生理底线”。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Fair enough. Tonight I'm cutting out late-night scrolling and calling it a night at ten-thirty sharp.",
+        "zh": "说得在理。今晚起我戒掉睡前刷手机，十点半准时洗洗睡！"
+      }
+    ],
+    "expressions": [
+      {
+        "function": "吐槽“昨晚没睡好、今天靠硬撑”",
+        "pattern": "I'm completely running on fumes today.",
+        "casual": "I'm totally wiped out—barely running on fumes right now.",
+        "polite": "I didn't get much rest last night, so I'm feeling a bit drained today.",
+        "tip": "和朋友或熟同事抱怨困倦，running on fumes / wiped out 极生动；和领导或客户温和说明状态，用 drained / didn't get much rest 更得体。"
+      },
+      {
+        "function": "看到别人很累时自然关心询问",
+        "pattern": "How many hours did you get?",
+        "casual": "Rough night? You look beat.",
+        "polite": "Everything okay? You seem a little tired this morning.",
+        "tip": "问别人睡了多久不用 how long did you sleep，老外习惯直接问 How many hours did you get?（直接指睡眠时长）。"
+      },
+      {
+        "function": "说明“熬夜其实得不偿失、效率暴跌”",
+        "pattern": "Being sleep-deprived tanks your focus.",
+        "casual": "Honestly, staying up late totally backfired on me.",
+        "polite": "I've found that sacrificing sleep ends up hurting my productivity the next day.",
+        "tip": "tank 作动词在美式口语里表示“暴跌、垮掉”（tank my focus / tank the exam）；backfire 表示“适得其反”。"
+      },
+      {
+        "function": "决定“今晚早点睡、不熬了”",
+        "pattern": "I'm calling it a night at ten-thirty sharp.",
+        "casual": "I'm crashing early tonight—no more late-night scrolling.",
+        "polite": "I'm going to turn in early tonight so I can recharge for tomorrow.",
+        "tip": "crash（倒头大睡）、call it a night（今晚收工）、turn in early（早些就寝）是“早点睡”从随性到礼貌的三档地道说法。"
+      }
+    ],
+    "chinglish_fixes": [
+      {
+        "chinglish": "I stayed up all the night yesterday, so I am very sleepy.",
+        "native": "I pulled an all-nighter last night, so I'm running on fumes.",
+        "why": "不说 stay up all the night，通宵固定用 pull an all-nighter；“昨晚”用 last night 而非 yesterday night；困到快撑不住用 running on fumes 或 beat。"
+      },
+      {
+        "chinglish": "I want to supply my sleep on Saturday.",
+        "native": "I'm hoping to catch up on sleep this Saturday.",
+        "why": "中文“补觉”直译成 supply/supplement sleep 会让老外一头雾水，地道短语永远是 catch up on sleep。"
+      },
+      {
+        "chinglish": "Lack of sleep will destroy my body's resistance.",
+        "native": "Being sleep-deprived leaves your immune system severely compromised.",
+        "why": "“抵抗力”不用 body's resistance，标准表达是 immune system；用 compromised（受损、被削弱）比 destroy 更精准自然。"
+      }
+    ],
+    "micro_task": "🚇 地铁 2 分钟轻声/默读实战：① 点击底部播放「生活对话」，跟读 Maya 和 Sam 的台词 2 遍，重点模仿 pull_an_all-nighter、running_on_fumes、call_it_a_night 的连读与重音；② 在心里用今天学的至少 2 个词块造一句今晚的睡眠承诺（例如：\"I'm totally running on fumes today, so I'm calling it a night before 11.\"）。"
+  }
+}

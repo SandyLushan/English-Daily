@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-29T13:13:39+08:00",
-  "total_lessons": 1,
+  "updated_at": "2026-12-30T08:05:21+08:00",
+  "total_lessons": 2,
   "lessons": [
+    {
+      "day": 2,
+      "slug": "day-002",
+      "date": "2026-12-30",
+      "stage": "Stage 1｜日常起居与习惯能量",
+      "life_scene": "熬夜、失眠、早起犯困与精力恢复",
+      "title": "总靠咖啡硬撑？把睡眠当成你的日常超能力",
+      "ted": {
+        "title": "Sleep is your superpower",
+        "speaker": "Matt Walker",
+        "duration": "19:19",
+        "url": "https://www.ted.com/talks/matt_walker_sleep_is_your_superpower"
+      },
+      "vocab_count": 9,
+      "vocab_preview": [
+        "pull an all-nighter",
+        "soak up",
+        "hit the save button",
+        "sleep-deprived"
+      ],
+      "audio_files": [
+        "lessons/day-002/audio/cues.json",
+        "lessons/day-002/audio/dialogue_normal.m4a",
+        "lessons/day-002/audio/ted_excerpt_normal.m4a",
+        "lessons/day-002/audio/ted_excerpt_slow.m4a",
+        "lessons/day-002/audio/vocab_drill.m4a"
+      ],
+      "json_path": "lessons/day-002/lesson.json"
+    },
     {
       "day": 1,
       "slug": "day-001",

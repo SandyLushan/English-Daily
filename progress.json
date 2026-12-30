@@ -6,7 +6,7 @@
     "accent": "en_US",
     "delivery": "GitHub Pages PWA (Mobile Subway Offline)"
   },
-  "current_day": 1,
+  "current_day": 2,
   "completed_days": [
     {
       "day": 1,
@@ -15,6 +15,14 @@
       "ted_title": "Try something new for 30 days",
       "ted_speaker": "Matt Cutts",
       "life_scene": "打破日常瓶颈 · 30天微习惯挑战"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-30",
+      "slug": "day-002",
+      "ted_title": "Sleep is your superpower",
+      "ted_speaker": "Matt Walker",
+      "life_scene": "熬夜、失眠、早起犯困与精力恢复"
     }
   ],
   "vocab_bank": [
@@ -25,7 +33,16 @@
     { "term": "fly by", "zh": "（时间）飞逝", "day": 1 },
     { "term": "give it a shot", "zh": "试一试", "day": 1 },
     { "term": "sustainable", "zh": "可持续的；能长期坚持的", "day": 1 },
-    { "term": "stick", "zh": "（习惯）固化、坚持下来", "day": 1 }
+    { "term": "stick", "zh": "（习惯）固化、坚持下来", "day": 1 },
+    { "term": "pull an all-nighter", "zh": "通宵熬夜赶工/复习", "day": 2 },
+    { "term": "soak up", "zh": "充分吸收（知识/阳光/氛围）", "day": 2 },
+    { "term": "hit the save button", "zh": "按下“保存键”（巩固记忆）", "day": 2 },
+    { "term": "sleep-deprived", "zh": "严重缺觉的；睡眠不足的", "day": 2 },
+    { "term": "compromised", "zh": "（免疫/安全/专注）受损的", "day": 2 },
+    { "term": "nonnegotiable", "zh": "没得商量的；不可妥协的底线", "day": 2 },
+    { "term": "catch up on (sleep)", "zh": "补觉；补回进度或近况", "day": 2 },
+    { "term": "run on fumes", "zh": "靠最后一口气硬撑；精力见底", "day": 2 },
+    { "term": "call it a night", "zh": "今晚到此为止；洗洗睡了", "day": 2 }
   ],
-  "updated_at": "2026-12-29T10:55:00+08:00"
+  "updated_at": "2026-12-30T08:03:00+08:00"
 }

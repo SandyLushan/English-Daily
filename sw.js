@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'english-daily-v1-202612291313';
+const CACHE_VERSION = 'english-daily-v2-202612300805';
 const APP_SHELL = [
   './',
   './index.html',
