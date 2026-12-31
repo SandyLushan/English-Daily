@@ -1,0 +1,437 @@
+{
+  "day": 3,
+  "date": "2026-12-31",
+  "stage": "Stage 1｜日常起居与习惯能量",
+  "life_scene": "健身房、跑步打卡与运动后感受",
+  "title": "不想去健身房？其实每次运动都在给大脑“升级”",
+  "estimated_minutes": "25-30",
+  "ted": {
+    "title": "The brain-changing benefits of exercise",
+    "speaker": "Wendy Suzuki",
+    "duration": "13:02",
+    "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise",
+    "context": "纽约大学神经科学教授 Wendy Suzuki 分享自己从“工作狂”到爱上运动的亲身转变，并用脑科学揭秘：哪怕只动 30 分钟，都能立刻提振情绪与专注力，长期还能把大脑练出抗衰老“护盾”。"
+  },
+  "audio_tracks": [
+    {
+      "id": "ted_normal",
+      "label": "TED精读 常速",
+      "file": "audio/ted_excerpt_normal.m4a"
+    },
+    {
+      "id": "ted_slow",
+      "label": "TED精读 慢速",
+      "file": "audio/ted_excerpt_slow.m4a"
+    },
+    {
+      "id": "dialogue",
+      "label": "生活对话",
+      "file": "audio/dialogue_normal.m4a"
+    },
+    {
+      "id": "vocab_drill",
+      "label": "词汇跟读",
+      "file": "audio/vocab_drill.m4a"
+    }
+  ],
+  "listening": {
+    "ted_focus_note": "有网时推荐直接点上方按钮看 13分02秒完整原片。重点精听 0:00–3:30（漂流觉醒与运动对情绪、注意力的即时提升）及 8:30–11:30（每周 3–4 次、每次 30 分钟的黄金法则），感受美式演讲中热情有力的重音与连读。",
+    "comprehension_questions": [
+      {
+        "question": "What made neuroscientist Wendy Suzuki finally start exercising regularly?",
+        "options": [
+          "Her doctor warned her about high blood pressure.",
+          "A river-rafting trip showed her she was out of shape, and she wanted to feel stronger.",
+          "She needed to lose weight quickly before a TV interview.",
+          "Her students challenged her to run a marathon."
+        ],
+        "answer_index": 1,
+        "explanation": "Wendy Suzuki 本是整天泡在实验室的“工作狂”，直到一次漂流旅行发现自己体力远不如人，才下定决心开始规律锻炼。"
+      },
+      {
+        "question": "According to the talk, how long can the focus boost from a single workout last afterward?",
+        "options": [
+          "Only about ten minutes",
+          "At least two hours",
+          "Exactly twenty-four hours",
+          "Only while you are still sweating"
+        ],
+        "answer_index": 1,
+        "explanation": "她指出，哪怕只做一次运动（a single workout），大脑在神经递质飙升后，注意力的切换与专注能力提升至少能持续两小时（at least two hours）。"
+      },
+      {
+        "question": "What is Wendy Suzuki's practical rule of thumb for getting brain-changing benefits?",
+        "options": [
+          "Train like a triathlete for two hours every morning.",
+          "Lift heavy weights only, without raising your heart rate.",
+          "Get 30 minutes of aerobic exercise three to four times a week.",
+          "Buy an expensive gym membership before starting."
+        ],
+        "answer_index": 2,
+        "explanation": "她给出的经验法则（rule of thumb）非常亲民：每周至少 3–4 次、每次 30 分钟让心率升上来的有氧运动，平时多走楼梯或快走都算数。"
+      }
+    ],
+    "cloze_items": [
+      {
+        "sentence": "Neuroscientist Wendy Suzuki calls exercise the single most {{transformative}} thing you can do for your brain today.",
+        "phonetics_tip": "most transformative 连读时 most 末尾的 t 常吞音不发，听感接近 /moʊs trænsˈfɔːrmətɪv/。"
+      },
+      {
+        "sentence": "A single workout releases feel-good chemicals that help you {{shake off}} stress and {{clear your head}} right away.",
+        "phonetics_tip": "shake off 连读为 /ʃeɪ-kɔːf/；right away 里的 t 弱化为美式闪音，接近 /raɪ-də-ˈweɪ/。"
+      },
+      {
+        "sentence": "Her {{rule of thumb}} is simple: aim for three to four 30-minute sessions a week to {{get your heart rate up}}.",
+        "phonetics_tip": "get your 连读常同化为 /ɡe-tʃər/；heart rate up 连读为 /hɑːrt reɪ-ɾʌp/。"
+      },
+      {
+        "sentence": "You don't need an expensive gym membership—just take the stairs or go for a brisk {{power walk}} around the block.",
+        "phonetics_tip": "don't need 里的 t 常作不送气停顿音；around the block 连读顺滑，末尾 k 轻爆破。"
+      },
+      {
+        "sentence": "Your legs might feel a little {{sore}} at first, but {{in the long run}}, you're building a stronger, sharper brain.",
+        "phonetics_tip": "at first 的 t 常弱化；in the long run 里 long 尾音后鼻音饱满，紧接 run。"
+      }
+    ]
+  },
+  "reading": {
+    "headline": "Why Moving Your Body Is the Best Upgrade for Your Brain",
+    "lead": "基于 Wendy Suzuki 演讲核心科学结论与真实金句精编的深度精读短文，融入今日全部 9 个高频美式表达。",
+    "word_count": "259",
+    "paragraphs": [
+      {
+        "en": "Have you ever noticed how a quick run can instantly lift a bad mood? Neuroscientist Wendy Suzuki argues that exercise is the single most transformative thing you can do for your brain today. Years ago, she was a workaholic professor who rarely worked out, until a river-rafting trip left her feeling weak and out of shape. Once she started moving regularly, she realized that simply working out did far more than trim her waist—it supercharged her focus, memory, and energy.",
+        "zh": "你有没有发现，出门跑上一小会儿，坏心情常常瞬间就烟消云散？神经科学家温迪·铃木指出，运动是你今天能为大脑做的最具蜕变效果的一件事。几年前，她还是个极少锻炼的工作狂教授，直到一次漂流旅行让她深感体力匮乏、身材走样。开始规律运动后她才惊喜发现，坚持锻炼的作用远不止收紧腰围——它还大大强化了她的专注力、记忆力和精力。"
+      },
+      {
+        "en": "Suzuki explains that exercise brings both immediate and long-term rewards. A single workout triggers a burst of brain chemicals like dopamine and serotonin, helping you shake off afternoon brain fog and clear your head right away. In fact, just one session sharpens your ability to shift and hold attention for at least two hours afterward.",
+        "zh": "铃木解释说，运动同时带来即时与长期的双重回报。哪怕只做一次锻炼，也能触发多巴胺和血清素等大脑化学物质飙升，帮你立刻甩掉午后的脑雾、清空思绪。事实上，单次运动就能让你在接下来的至少两小时里，切换与保持注意力的能力变得更敏锐。"
+      },
+      {
+        "en": "In the long run, regular movement actually reshapes the brain's anatomy. Aerobic exercise produces brand-new brain cells in the hippocampus, strengthening your long-term memory, while also boosting the prefrontal cortex—the area behind smart decision-making. Even better, building a stronger brain acts like a protective shield against aging and memory decline.",
+        "zh": "从长远来看，规律运动甚至能重塑大脑的生理结构。有氧运动会在海马体中催生全新的脑细胞，增强你的长期记忆，同时强化负责明智决策的前额叶皮层。更棒的是，练就一个更强壮的大脑，就像为它披上一层对抗衰老和记忆衰退的保护盾。"
+      },
+      {
+        "en": "So what is the minimum dose? You do not need to train for a marathon or buy a pricey gym pass. Suzuki's rule of thumb is simple: aim for three to four 30-minute sessions a week to get your heart rate up. Take the stairs, go for a brisk power walk around the block, or turn on music and move—your muscles might feel a little sore tomorrow, but your brain will thank you.",
+        "zh": "那么最低起效量是多少呢？你完全不需要去练马拉松，也不用办昂贵的健身卡。铃木的经验法则很简单：每周争取做三到四次、每次 30 分钟能把心率带起来的运动。多爬楼梯、绕着街区快走一圈，或者放点音乐动起来——明天肌肉也许会有点酸痛，但你的大脑会感谢你的。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "In Paragraph 2, what immediate effect does a single workout have on your brain?",
+        "options": [
+          "It instantly creates thousands of new memory cells within ten minutes.",
+          "It releases brain chemicals that clear brain fog and sharpen focus for at least two hours.",
+          "It guarantees eight hours of deep sleep that night.",
+          "It replaces the need for regular exercise later in the week."
+        ],
+        "answer_index": 1,
+        "explanation": "第 2 段指出，单次锻炼会立刻激发多巴胺和血清素等神经递质，帮你甩掉脑雾（shake off brain fog），并让专注力提升至少两小时。"
+      },
+      {
+        "question": "According to Paragraph 3, which two brain regions grow stronger with regular aerobic exercise?",
+        "options": [
+          "The visual cortex and the spinal cord",
+          "The hippocampus and the prefrontal cortex",
+          "The brainstem and the inner ear",
+          "The cerebellum and the optic nerve"
+        ],
+        "answer_index": 1,
+        "explanation": "长期规律有氧运动会强化负责记忆的海马体（hippocampus）以及负责决策与专注的前额叶皮层（prefrontal cortex）。"
+      },
+      {
+        "question": "What does the author imply in Paragraph 4 by saying \"You do not need to train for a marathon or buy a pricey gym pass\"?",
+        "options": [
+          "Running marathons is dangerous for brain health.",
+          "Gym memberships never work for busy office workers.",
+          "Everyday brisk movement—like stairs or a power walk—counts as real brain-boosting exercise.",
+          "Listening to music is just as effective as aerobic exercise."
+        ],
+        "answer_index": 2,
+        "explanation": "结合后文 Take the stairs 和 power walk 可知，作者想传达日常碎片化快走、爬楼梯等能让心率升起来的运动同样有效，门槛很低。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "work out",
+      "ipa": "/wɜːrk aʊt/",
+      "pos": "phrasal verb",
+      "zh": "锻炼、健身；也指“（计划）行得通、顺利解决”",
+      "cet6_vs_native": {
+        "cet6": "do physical exercise at the fitness center",
+        "native": "I usually work out three times a week after work."
+      },
+      "ted_quote": {
+        "en": "I decided to go back to the gym, and I started working out.",
+        "zh": "我决定重返健身房，开始规律锻炼。"
+      },
+      "daily_example": {
+        "en": "I didn't have time to work out this morning, so I'm hitting the gym tonight.",
+        "zh": "今早没来得及锻炼，所以我打算今晚去健身房练一下。"
+      },
+      "usage_note": "注意区分：分开写 work out 是动词短语（锻炼），合写 workout 是名词（一次锻炼，如 a 30-minute workout）。口语里去健身房常说 hit the gym。"
+    },
+    {
+      "term": "transformative",
+      "ipa": "/trænsˈfɔːrmətɪv/",
+      "pos": "adj.",
+      "zh": "带来彻底改变的；蜕变式的（极正面的提升）",
+      "cet6_vs_native": {
+        "cet6": "having a very huge and positive influence",
+        "native": "Building a running habit was honestly transformative for my energy."
+      },
+      "ted_quote": {
+        "en": "Exercise is the single most transformative thing that you can do for your brain today.",
+        "zh": "运动是你今天能为大脑做的最具改变力的一件事。"
+      },
+      "daily_example": {
+        "en": "Even a short 20-minute walk at lunch can feel transformative on a stressful day.",
+        "zh": "哪怕只是午休出门走二十分钟，在高压的日子里也能带来脱胎换骨般的舒缓感。"
+      },
+      "usage_note": "比 life-changing 略高级一点点但毫不生硬，常搭配 transformative experience / habit / impact。"
+    },
+    {
+      "term": "get your heart rate up",
+      "ipa": "/ɡet jʊr hɑːrt reɪt ʌp/",
+      "pos": "idiom",
+      "zh": "让心率升上来（达到有效有氧运动强度）",
+      "cet6_vs_native": {
+        "cet6": "increase your heartbeat through aerobic activity",
+        "native": "Just 20 minutes of jogging is enough to get your heart rate up."
+      },
+      "ted_quote": {
+        "en": "You want to get aerobic exercise in. That is, get your heart rate up.",
+        "zh": "你需要摄入有氧运动——也就是说，让心率升上来。"
+      },
+      "daily_example": {
+        "en": "I don't do anything fancy—just jumping rope for fifteen minutes to get my heart rate up.",
+        "zh": "我不搞太复杂的项目，就跳绳十五分钟把心率带起来。"
+      },
+      "usage_note": "健身房和运动播客高频词！同类实用表达：break a sweat（出出汗）、cool down（运动后拉伸放松）。"
+    },
+    {
+      "term": "rule of thumb",
+      "ipa": "/ruːl əv θʌm/",
+      "pos": "idiom",
+      "zh": "经验法则；不死板但好用的实用标准",
+      "cet6_vs_native": {
+        "cet6": "a general practical guideline based on experience",
+        "native": "A good rule of thumb is to move for 30 minutes a day."
+      },
+      "ted_quote": {
+        "en": "The rule of thumb is you want to get three to four times a week exercise minimum, 30 minutes an exercise session.",
+        "zh": "经验法则是：每周至少运动三到四次，每次 30 分钟。"
+      },
+      "daily_example": {
+        "en": "As a rule of thumb, I never eat a heavy meal right before going for a run.",
+        "zh": "按我的经验，跑步前千万别吃得太饱太油腻。"
+      },
+      "usage_note": "聊做饭、健身、理财、沟通技巧时都超好用：As a rule of thumb, ...（一般经验来说……）。"
+    },
+    {
+      "term": "power walk",
+      "ipa": "/ˈpaʊər wɔːk/",
+      "pos": "noun / verb",
+      "zh": "健步走；大步快走（介于散步和慢跑之间的快走）",
+      "cet6_vs_native": {
+        "cet6": "walk very quickly for health purposes",
+        "native": "I usually go for a quick power walk around the park after dinner."
+      },
+      "ted_quote": {
+        "en": "Add an extra walk around the block in your power walk. You see stairs — take stairs.",
+        "zh": "健步走时多绕街区走一圈；看到楼梯，就走楼梯。"
+      },
+      "daily_example": {
+        "en": "Too tired to run today, so I'm just going to do a 30-minute power walk with a podcast.",
+        "zh": "今天太累跑不动了，戴上耳机听着播客快走三十分钟算了。"
+      },
+      "usage_note": "既可作名词（go for a power walk），也可作动词（power-walk to the subway station 快步走到地铁站）。"
+    },
+    {
+      "term": "shake off",
+      "ipa": "/ʃeɪk ɔːf/",
+      "pos": "phrasal verb",
+      "zh": "甩掉、摆脱（疲惫、坏情绪、困意或轻伤）",
+      "cet6_vs_native": {
+        "cet6": "get rid of a bad mood or tiredness",
+        "native": "A quick stretch helps me shake off that afternoon slump."
+      },
+      "ted_quote": {
+        "en": "One single workout will immediately increase levels of neurotransmitters like dopamine, serotonin, and noradrenaline.",
+        "zh": "单次运动就能立刻提升多巴胺、血清素和去甲肾上腺素等神经递质水平。"
+      },
+      "daily_example": {
+        "en": "I went for a short jog to shake off all the stress from today's meetings.",
+        "zh": "我出门慢跑了一小段，把今天开会攒的一肚子压力全甩掉。"
+      },
+      "usage_note": "日常高频搭配：shake off the stress（甩掉压力）、shake off sleepiness（赶走困意）、shake off a cold（熬过小感冒）。"
+    },
+    {
+      "term": "clear your head",
+      "ipa": "/klɪr jʊr hed/",
+      "pos": "idiom",
+      "zh": "清空思绪、理清头绪、让脑子喘口气",
+      "cet6_vs_native": {
+        "cet6": "stop thinking about worries and refresh my mind",
+        "native": "I need to step outside and clear my head."
+      },
+      "ted_quote": {
+        "en": "A single workout can improve your ability to shift and focus attention, and that focus improvement will last for at least two hours.",
+        "zh": "单次运动能提升你切换与集中注意力的能力，而且这种专注力提升至少持续两小时。"
+      },
+      "daily_example": {
+        "en": "Whenever I hit a wall at work, I walk around the block just to clear my head.",
+        "zh": "每当工作卡壳时，我就会下楼绕着街区走一圈，让脑子清醒一下。"
+      },
+      "usage_note": "注意所有格随主语变化：clear my head / clear your head / clear her head。千万别直译成 wash my brain（那是洗脑！）或 empty my head。"
+    },
+    {
+      "term": "in the long run",
+      "ipa": "/ɪn ðə lɔːŋ rʌn/",
+      "pos": "idiom",
+      "zh": "从长远来看；长期坚持下来",
+      "cet6_vs_native": {
+        "cet6": "over a long period of time in the future",
+        "native": "Stretching takes five extra minutes, but it saves your knees in the long run."
+      },
+      "ted_quote": {
+        "en": "Simply moving your body has immediate, long-lasting and protective benefits for your brain.",
+        "zh": "仅仅是活动身体，就能为大脑带来即时的、持久的以及保护性的益处。"
+      },
+      "daily_example": {
+        "en": "Cooking at home and working out regularly pays off huge in the long run.",
+        "zh": "自己做饭加上规律运动，长期下来回报真的特别大。"
+      },
+      "usage_note": "比学术味很重的 from a long-term perspective 口语化十倍，既可用于正经讨论，也能用于日常算时间账、健康账。"
+    },
+    {
+      "term": "sore",
+      "ipa": "/sɔːr/",
+      "pos": "adj.",
+      "zh": "（运动后肌肉）酸痛的；发酸发胀的",
+      "cet6_vs_native": {
+        "cet6": "my leg muscles are painful after running",
+        "native": "My legs are super sore after leg day yesterday."
+      },
+      "ted_quote": {
+        "en": "You don't have to become a triathlete to get these effects.",
+        "zh": "你不必练成铁人三项运动员也能收获这些大脑益处。"
+      },
+      "daily_example": {
+        "en": "I'm a little sore today, so I'll probably just stretch instead of lifting weights.",
+        "zh": "我今天浑身有点酸痛，所以大概只做下拉伸，不举铁了。"
+      },
+      "usage_note": "健身房必会词！肌肉酸痛说 sore（I'm sore / my shoulders are sore），嗓子疼也用 sore throat。hurt 多指受伤刺痛，painful 偏严重剧痛。"
+    }
+  ],
+  "review_words": [
+    {
+      "term": "give it a shot",
+      "from_day": 1,
+      "zh": "试一试",
+      "quick_prompt": "复现造句：没跑过夜跑或没试过帕梅拉？→ I've never tried evening jogging before, so I'll give it a shot tonight."
+    },
+    {
+      "term": "sustainable",
+      "from_day": 1,
+      "zh": "可持续的；能长期坚持的",
+      "quick_prompt": "复现造句：每天跑十公里不现实，每周三四次才可持续 → Running 10K every day isn't sustainable, so 30 minutes four times a week works better."
+    },
+    {
+      "term": "stick",
+      "from_day": 1,
+      "zh": "（习惯）固化、坚持下来",
+      "quick_prompt": "复现造句：找个搭子一起打卡更容易坚持 → Having a workout buddy makes it way easier for the habit to stick."
+    }
+  ],
+  "speaking": {
+    "scenario_title": "下班约运动：克服懒癌，聊聊运动后“大脑开机”的爽感",
+    "scenario_setup": "周四傍晚刚走出写字楼，Sam 拎着运动包问 Maya 要不要一起去夜跑或快走。Maya 嫌自己好久没练怕明天腿酸，Sam 用 Wendy Suzuki 的 TED 演讲给她“安利”了最低门槛的 30 分钟运动法则。",
+    "dialogue": [
+      {
+        "speaker": "Sam",
+        "en": "Hey, are you heading straight home, or do you wanna go for a quick run to clear your head?",
+        "zh": "嘿，你这是直接回家，还是想一起慢跑一小会儿、顺便清空下脑子？"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Honestly, I haven't worked out in weeks. Last time I pushed too hard, my legs were super sore for three days.",
+        "zh": "说实话，我都好几周没锻炼了。上次练得太狠，我腿足足酸痛了三天。"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Haha, we don't need to go crazy. I just watched Wendy Suzuki's TED talk about how exercise changes your brain—even a single 30-minute session boosts your mood and focus right away.",
+        "zh": "哈哈，咱们不用练那么拼。我刚看了 Wendy Suzuki 关于运动重塑大脑的 TED 演讲——哪怕只动 30 分钟，也能立刻提振情绪和专注力。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Really? So it doesn't have to be an intense two-hour gym session?",
+        "zh": "真的假的？意思是不必非得在健身房死磕两小时？"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Not at all! Her rule of thumb is three or four 30-minute workouts a week—just enough to get your heart rate up. Even a brisk power walk counts, and in the long run it protects your memory too.",
+        "zh": "完全不用！她的经验法则是每周三到四次、每次 30 分钟——只要能把心率带起来就行。哪怕是快步走也算数，而且长期下来还能保护记忆力。"
+      },
+      {
+        "speaker": "Maya",
+        "en": "Okay, that actually sounds sustainable. Let's shake off today's stress and do a 30-minute power walk by the river first!",
+        "zh": "行，这听起来倒挺能坚持下去的。咱们先去河边快走 30 分钟，把今天的压力甩掉！"
+      },
+      {
+        "speaker": "Sam",
+        "en": "Awesome—let's give it a shot tonight, and maybe the habit will finally stick!",
+        "zh": "太棒了——今晚先试试看，说不定这回健身习惯真能立住！"
+      }
+    ],
+    "expressions": [
+      {
+        "function": "下班后自然约朋友去跑步/锻炼",
+        "pattern": "Do you wanna go for a quick run to clear your head?",
+        "casual": "Wanna hit the gym or go for a brisk walk after work?",
+        "polite": "Would you like to join me for a light walk later? It might be nice to get some fresh air.",
+        "tip": "美式口语约人运动常用 go for a run / hit the gym / get some fresh air，比 do sports 自然得多。"
+      },
+      {
+        "function": "表示自己“好久没练了、怕太猛吃不消”",
+        "pattern": "I haven't worked out in weeks.",
+        "casual": "I'm so out of shape right now—let's take it easy.",
+        "polite": "I'm a bit out of practice, so I'd prefer to start at an easy pace.",
+        "tip": "out of shape 指“体能下降/走样”，take it easy 指“悠着点、别太拼”，是约运动的黄金减压句。"
+      },
+      {
+        "function": "描述“运动完心情变爽、压力散去”",
+        "pattern": "Let's shake off today's stress.",
+        "casual": "Sweating it out really helped me clear my head.",
+        "polite": "Getting some exercise really helps me unwind after a busy day.",
+        "tip": "sweat it out（出汗排解压力）和 unwind（放松下来）是描述运动后爽感的超高频词。"
+      },
+      {
+        "function": "聊长期收益“只要能坚持，久了回报很大”",
+        "pattern": "In the long run, it protects your memory too.",
+        "casual": "Stick with it—it'll totally pay off in the long run.",
+        "polite": "Consistent movement makes a meaningful difference over time.",
+        "tip": "pay off（带来回报/值回票价）搭配 in the long run 是日常鼓励别人或复盘习惯时的万能结尾。"
+      }
+    ],
+    "chinglish_fixes": [
+      {
+        "chinglish": "I want to do sports at the gym to relax my brain.",
+        "native": "I'm going to work out at the gym to clear my head.",
+        "why": "母语者很少说 do sports（多指竞技体育项目），日常去健身锻炼用 work out 或 exercise；“让脑子放松清醒”不说 relax my brain，地道说法是 clear my head / unwind。"
+      },
+      {
+        "chinglish": "After running yesterday, my legs are very painful today.",
+        "native": "My legs are super sore after yesterday's run.",
+        "why": "运动后的正常肌肉酸痛用 sore，不用 painful（painful 听起来像拉伤或剧痛到要看医生）。"
+      },
+      {
+        "chinglish": "Walking fast can also improve my heart jumping speed.",
+        "native": "Even a brisk power walk is enough to get your heart rate up.",
+        "why": "“心跳速度”标准说法是 heart rate，“让心率升起来”固定搭配是 get your heart rate up；快走叫 power walk 或 brisk walk。"
+      }
+    ],
+    "micro_task": "🚇 地铁 2 分钟轻声/默读实战：① 点击底部播放「生活对话」，跟读 Sam 和 Maya 的台词 2 遍，重点模仿 clear_your_head、get_your_heart_rate_up、shake_off 的连读；② 在心里用今天学的至少 2 个词块说一句你的本周运动小计划（例如：\"I'm going for a 30-minute power walk tonight to shake off stress and get my heart rate up.\"）。"
+  }
+}

@@ -1,7 +1,36 @@
 {
-  "updated_at": "2026-12-30T08:05:21+08:00",
-  "total_lessons": 2,
+  "updated_at": "2026-12-31T08:03:53+08:00",
+  "total_lessons": 3,
   "lessons": [
+    {
+      "day": 3,
+      "slug": "day-003",
+      "date": "2026-12-31",
+      "stage": "Stage 1｜日常起居与习惯能量",
+      "life_scene": "健身房、跑步打卡与运动后感受",
+      "title": "不想去健身房？其实每次运动都在给大脑“升级”",
+      "ted": {
+        "title": "The brain-changing benefits of exercise",
+        "speaker": "Wendy Suzuki",
+        "duration": "13:02",
+        "url": "https://www.ted.com/talks/wendy_suzuki_the_brain_changing_benefits_of_exercise"
+      },
+      "vocab_count": 9,
+      "vocab_preview": [
+        "work out",
+        "transformative",
+        "get your heart rate up",
+        "rule of thumb"
+      ],
+      "audio_files": [
+        "lessons/day-003/audio/cues.json",
+        "lessons/day-003/audio/dialogue_normal.m4a",
+        "lessons/day-003/audio/ted_excerpt_normal.m4a",
+        "lessons/day-003/audio/ted_excerpt_slow.m4a",
+        "lessons/day-003/audio/vocab_drill.m4a"
+      ],
+      "json_path": "lessons/day-003/lesson.json"
+    },
     {
       "day": 2,
       "slug": "day-002",

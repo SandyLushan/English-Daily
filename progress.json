@@ -6,7 +6,7 @@
     "accent": "en_US",
     "delivery": "GitHub Pages PWA (Mobile Subway Offline)"
   },
-  "current_day": 2,
+  "current_day": 3,
   "completed_days": [
     {
       "day": 1,
@@ -23,6 +23,14 @@
       "ted_title": "Sleep is your superpower",
       "ted_speaker": "Matt Walker",
       "life_scene": "熬夜、失眠、早起犯困与精力恢复"
+    },
+    {
+      "day": 3,
+      "date": "2026-12-31",
+      "slug": "day-003",
+      "ted_title": "The brain-changing benefits of exercise",
+      "ted_speaker": "Wendy Suzuki",
+      "life_scene": "健身房、跑步打卡与运动后感受"
     }
   ],
   "vocab_bank": [
@@ -42,7 +50,16 @@
     { "term": "nonnegotiable", "zh": "没得商量的；不可妥协的底线", "day": 2 },
     { "term": "catch up on (sleep)", "zh": "补觉；补回进度或近况", "day": 2 },
     { "term": "run on fumes", "zh": "靠最后一口气硬撑；精力见底", "day": 2 },
-    { "term": "call it a night", "zh": "今晚到此为止；洗洗睡了", "day": 2 }
+    { "term": "call it a night", "zh": "今晚到此为止；洗洗睡了", "day": 2 },
+    { "term": "work out", "zh": "锻炼、健身；顺利解决", "day": 3 },
+    { "term": "transformative", "zh": "带来彻底改变的；蜕变式的", "day": 3 },
+    { "term": "get your heart rate up", "zh": "让心率升上来", "day": 3 },
+    { "term": "rule of thumb", "zh": "经验法则；实用大致标准", "day": 3 },
+    { "term": "power walk", "zh": "健步走；大步快走", "day": 3 },
+    { "term": "shake off", "zh": "甩掉、摆脱（压力/困意）", "day": 3 },
+    { "term": "clear your head", "zh": "清空思绪、让脑子清醒", "day": 3 },
+    { "term": "in the long run", "zh": "从长远来看；长期下来", "day": 3 },
+    { "term": "sore", "zh": "（运动后肌肉）酸痛的", "day": 3 }
   ],
-  "updated_at": "2026-12-30T08:03:00+08:00"
+  "updated_at": "2026-12-31T08:05:00+08:00"
 }
